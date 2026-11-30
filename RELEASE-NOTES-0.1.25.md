@@ -21,7 +21,7 @@ Pro adds unlimited checklists, folders, multiple active runs per checklist, and 
 US $7.99, one-time purchase through Dodo Payments inside the app. Local currency and applicable taxes appear at checkout. Use Pro on up to 3 devices. Pro works offline for 7 days after verification; connect at least once a week to keep it verified. The license has no expiration.
 
 ## Support
-Email serviceamanuel@gmail.com for help.
+Email productionszema@gmail.com for help.
 
 ## Installer checksum
 SHA-256:

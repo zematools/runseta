@@ -57,7 +57,7 @@ Screenshots show the real app with sample projects. Some pictured features requi
 
 Checklist work is stored locally and works offline. Runseta does not provide its own cloud synchronization. After activation, Pro works offline without a time limit. Internet is required for downloads, purchases, and activation. License status is checked when online.
 
-Read the [privacy policy](https://zematools.github.io/runseta/privacy.html). For questions or feedback, email [serviceamanuel@gmail.com](mailto:serviceamanuel@gmail.com).
+Read the [privacy policy](https://zematools.github.io/runseta/privacy.html). For questions or feedback, email [productionszema@gmail.com](mailto:productionszema@gmail.com).
 
 Developed by **Amanuel Yohannes**.
 
